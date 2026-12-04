@@ -1,12 +1,15 @@
 {
     "name": "n8n-nodes-scrub",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "description": "n8n community node package for scrub email validator by nerd zero",
     "license": "MIT",
     "homepage": "",
     "keywords": [
-        "n8n-community-node-package"
+        "n8n-community-node-package", "n8n-nodes-scrub", "n8n-community-node-scrub"
     ],
+    "publishConfig": {
+        "access": "public"
+    },
     "author": {
         "name": "nerdzero",
         "email": "developer@n0.rocks"
