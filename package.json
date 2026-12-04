@@ -1,6 +1,6 @@
 {
     "name": "n8n-nodes-scrub",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "description": "n8n community node package for scrub email validator by nerd zero",
     "license": "MIT",
     "homepage": "",
